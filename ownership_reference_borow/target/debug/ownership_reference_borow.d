@@ -1,0 +1,1 @@
+/Users/deckytan/my-space/Programming/Belajar/learn-rust/ownership_reference_borow/target/debug/ownership_reference_borow: /Users/deckytan/my-space/Programming/Belajar/learn-rust/ownership_reference_borow/src/main.rs
